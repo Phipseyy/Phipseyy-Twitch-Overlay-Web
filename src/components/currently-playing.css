@@ -1,0 +1,109 @@
+:host {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+.currently-playing-content {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1vw;
+    gap: 1vw;
+}
+
+#track-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    align-self: end;
+    width: -webkit-fill-available;
+    height: -webkit-fill-available;
+    overflow: hidden;
+}
+
+#spectrum-canvas {
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+#track-title, 
+#track-artist {
+    margin-bottom: 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+    flex: none
+}
+
+#track-title {
+    animation: scroll-text 10s linear infinite;
+    padding-left: 100%;
+}
+
+@keyframes scroll-text {
+    0% { transform: translateX(-100); }
+    100% { transform: translateX(-100%);}
+}
+
+#track-artwork {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    border-radius: 1vh;
+    margin: 0;
+    opacity: 1; 
+    transition: opacity 0.5s linear(0 0%, 0 1.8%, 0.01 3.6%, 0.03 6.35%, 0.07 9.1%, 0.13 11.4%, 0.19 13.4%, 0.27 15%, 0.34 16.1%, 0.54 18.35%, 0.66 20.6%, 0.72 22.4%, 0.77 24.6%, 0.81 27.3%, 0.85 30.4%, 0.88 35.1%, 0.92 40.6%, 0.94 47.2%, 0.96 55%, 0.98 64%, 0.99 74.4%, 1 86.4%, 1 100%);
+}
+
+#track-artwork.fade-out {
+    opacity: 0;
+}
+
+#track-title {
+    font-size: 3.5vh;
+    font-weight: bold;
+}
+
+#track-artist {
+    font-size: 2.3vh;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 0.5vh;
+    background-color: var(--textPrimary);
+    border-radius: 0.25vh;
+    flex: none;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 0.5vh;
+    background-color: var(--songProgressBar);
+    border-radius: 0.25vh;
+    transition: width 1s linear; 
+}
+
+.auth-message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 20px;
+    text-align: center;
+}
+.auth-message a {
+    color: var(--songProgressBar);
+    font-weight: bold;
+    text-decoration: none;
+}
+.auth-message a:hover {
+    text-decoration: underline;
+}

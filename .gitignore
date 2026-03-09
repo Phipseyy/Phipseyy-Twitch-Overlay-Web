@@ -1,0 +1,6 @@
+# Local generated config
+src/js/config.js
+config.js
+# IDE/editor folders
+.idea/
+.vscode/

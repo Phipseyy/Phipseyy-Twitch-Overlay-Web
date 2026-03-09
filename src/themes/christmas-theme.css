@@ -1,0 +1,22 @@
+:root {
+    --gradientStart: #8A71B3;
+    --gradientEnd: #E88A98;
+    --backgroundSpeed: 15s;
+
+    --textPrimary: #8da9c4;
+    --dropShadow: rgba(0, 0, 0, 0.5);
+
+    --windowBg: #0b2545;
+    --windowContentBg: #13315c47;
+    --buttonClose: #9F1F0A;
+    --buttonUnlabled: #3F3D42;
+
+    --songProgressBar: #134074;
+
+    --socialsColorTint: #8da9c4;
+    --twitch: #9146FF;
+    --discord: #5865F2;
+    --twitter: #1DA1F2;
+    
+    --greenScreenDebug: #04F404;
+}

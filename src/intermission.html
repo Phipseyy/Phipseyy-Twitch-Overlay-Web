@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stream Overlay</title>
+    <link rel="stylesheet" href="themes/default-theme.css" id="theme-link">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/intermission.css">
+    <script src="https://cdn.jsdelivr.net/npm/spotify-web-api-js"></script>
+    <script src="./js/video-loader.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="./components/chat-box.js"></script>
+    <script src="./components/window-box.js"></script>
+    <script src="./components/currently-playing.js"></script>
+    <script src="./components/tab-bar.js"></script>
+</head>
+<body>
+<div class="gradient-background"></div>
+
+<video class="video-background" autoplay muted loop>
+    <source type="video/mp4">
+</video>
+
+<div class="content">
+
+    <div class="info-side">
+        <window-box title="Webcam" class="webcam">
+            <div class="webcamContent">
+                <img src="https://cdn.7tv.app/emote/01GHKPZR20000E4EPNW8CYZAVC/4x.avif">
+            </div>
+        </window-box>
+
+        <window-box title="Stream Chat" class="stream-chat">
+            <chat-box></chat-box>
+        </window-box>
+
+        <window-box title="Currently Playing" class="currently-playing">
+            <currently-playing></currently-playing>
+        </window-box>
+    </div>
+
+    <div class="gameplay-side">
+        <window-box title="Game" class="game-window">
+            <div class="gameContent"></div>
+        </window-box>
+    </div>
+</div>
+
+<tab-bar></tab-bar>
+</body>
+</html>

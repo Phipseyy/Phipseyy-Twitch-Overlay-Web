@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Tiny5&display=swap');
+
+:root {
+    twitchPurple: #9146FF;
+    discordlurple: #5865F2;
+    twitter-blue: #1DA1F2;
+    greenScreenDebug: #04F404;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--textPrimary);
+}
+
+body {
+    font-family: "Tiny5";
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    overflow: hidden;
+    color: var(--textPrimary);
+    position: relative;
+}
+
+.gradient-background {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 133vmax;
+    height: 133vmax;
+    background: linear-gradient(45deg, var(--gradientStart), var(--gradientEnd));
+    animation: rotate var(--backgroundSpeed) linear infinite;
+    transform-origin: center;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+.content {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-content: stretch;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.dropshadow {
+    filter: drop-shadow(-0.5vw 1vh 5px var(--dropShadow))
+}

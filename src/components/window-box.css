@@ -1,0 +1,57 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    border-radius: 1vh;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    filter: drop-shadow(-0.5vw 1vh 5px var(--dropShadow));
+}
+
+.window-header {
+    font-family: "Tiny5";
+    color: var(--textPrimary);
+    background: var(--windowBg);
+    padding: 0.3vh 0.7vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 3vh;
+}
+
+.window-header .title {
+    font-size: 2.5vh;
+    color: var(--textPrimary);
+}
+
+.window-controls {
+    display: flex;
+    width: 3vw;
+    justify-content: space-between;
+}
+
+.control {
+    width: 0.75vw;
+    height: 0.75vw;
+    border-radius: 50%;
+    background: #666;
+}
+
+.control:nth-child(1) { background: var(--buttonUnlabled); }
+.control:nth-child(2) { background: var(--buttonUnlabled); }
+.control:nth-child(3) { background: var(--buttonClose); }
+
+.window-content {
+    background: var(--windowContentBg);
+    border: 0.1vh solid var(--windowBg);
+    border-top: none;
+    overflow: hidden;
+    display: flex;
+    flex: 1;
+}
+
+.window-content slot, ::slotted(iframe) { 
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+ }
